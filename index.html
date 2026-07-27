@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premier Painting Co. | Professional Painters in BC</title>
+    <style>
+        /* --- General Styles --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            color: #333;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- Header & Navigation --- */
+        header {
+            background-color: #ffffff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #1e3a8a;
+        }
+        .logo span {
+            color: #0284c7;
+        }
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+        .nav-links a {
+            font-weight: 600;
+            color: #4b5563;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover {
+            color: #0284c7;
+        }
+        .btn-header {
+            background-color: #0284c7;
+            color: #fff !important;
+            padding: 8px 16px;
+            border-radius: 5px;
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            background: linear-gradient(rgba(30, 58, 138, 0.85), rgba(30, 58, 138, 0.85)), 
+                        url('https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=1200&q=80') center/cover;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .btn-cta {
+            display: inline-block;
+            background-color: #f97316;
+            color: white;
+            padding: 12px 30px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        .btn-cta:hover {
+            background-color: #ea580c;
+        }
+
+        /* --- Services --- */
+        .services {
+            padding: 70px 0;
+            background-color: #ffffff;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            color: #1e3a8a;
+            margin-bottom: 40px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        .card {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .card h3 {
+            color: #0284c7;
+            margin-bottom: 15px;
+        }
+
+        /* --- About & Regional Coverage --- */
+        .about {
+            padding: 70px 0;
+            background-color: #f1f5f9;
+        }
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        /* --- Contact Section --- */
+        .contact {
+            padding: 70px 0;
+            background-color: #ffffff;
+        }
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .info-item h4 {
+            color: #1e3a8a;
+            font-size: 1.1rem;
+        }
+        .contact-form form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .contact-form input, 
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+        .contact-form button {
+            background-color: #1e3a8a;
+            color: white;
+            border: none;
+            padding: 12px;
+            font-size: 1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .contact-form button:hover {
+            background-color: #0284c7;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background-color: #0f172a;
+            color: #94a3b8;
+            text-align: center;
+            padding: 20px 0;
+            font-size: 0.9rem;
+        }
+
+        /* --- Mobile Responsive --- */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none; /* Can be expanded into a mobile menu */
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">[Your Business Name] <span>Painting</span></div>
+                <ul class="nav-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact" class="btn-header">Get a Free Quote</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Quality Painting Services Across British Columbia</h1>
+            <p>Transforming residential and commercial properties with precision, premium paints, and dependable local craftsmanship.</p>
+            <a href="#contact" class="btn-cta">Request Your Free Estimate</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Interior Painting</h3>
+                    <p>Walls, ceilings, trim, doors, and custom accent walls using low-VOC, durable paints.</p>
+                </div>
+                <div class="card">
+                    <h3>Exterior Painting</h3>
+                    <p>Weather-resistant exterior coatings for siding, stucco, wood trim, decks, and fences engineered for BC weather.</p>
+                </div>
+                <div class="card">
+                    <h3>Commercial Services</h3>
+                    <p>Reliable commercial painting solutions tailored for offices, retail stores, and multi-family developments.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <h2 class="section-title">Serving British Columbia</h2>
+                <p>We take pride in providing top-tier painting services to homeowners and businesses. Fully licensed and insured, our team ensures clean worksites, punctual service, and long-lasting results built to withstand BC's coastal and seasonal climates.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us For A Quote</h2>
+            <div class="contact-container">
+                <!-- Contact Info Placeholder -->
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h4>Phone</h4>
+                        <p><a href="tel:1234567890">(604) 555-0199</a></p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Email</h4>
+                        <p><a href="mailto:info@yourcompany.ca">info@yourcompany.ca</a></p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Service Area</h4>
+                        <p>Vancouver, Fraser Valley, Victoria, and surrounding BC communities</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Hours</h4>
+                        <p>Monday – Saturday: 7:00 AM – 6:00 PM</p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <form action="#" method="POST">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your Email Address" required>
+                        <input type="tel" name="phone" placeholder="Phone Number" required>
+                        <textarea name="message" rows="4" placeholder="Tell us about your project (interior, exterior, approximate timeline)..." required></textarea>
+                        <button type="submit">Submit Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 [Your Business Name]. All rights reserved. Servicing British Columbia, Canada.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
